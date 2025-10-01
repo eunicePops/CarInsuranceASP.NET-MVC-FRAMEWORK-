@@ -1,0 +1,34 @@
+﻿@model CarInsurance.Models.QuoteSummaryViewModel
+
+
+@{
+    ViewBag.Title = "QuoteSummary";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>QuoteSummary</h2>
+
+<table class="table table-bordered table-striped">
+    <tr>
+        <th>Total Quotes</th>
+        <td>@Model.TotalQuotes</td>
+    </tr>
+    <tr>
+        <th>Average Quote</th>
+        <td>@Model.AverageQuote.ToString("C")</td>
+
+    </tr>
+    <tr>
+        <th>Highest Quote</th>
+        <td>@Model.HighestQuote.ToString("C")</td>
+    </tr>
+    <tr>
+        <th>Lowest Quote</th>
+        <td>@Model.LowestQuote.ToString("C")</td>
+    </tr>
+    <p>
+    @Html.ActionLink("Back to List", "Index")
+    </p>
+
+</table>
+
